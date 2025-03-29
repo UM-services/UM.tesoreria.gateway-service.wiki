@@ -1,5 +1,73 @@
 # Issues Cerrados - Gateway Service
 
+## #27: docs: actualización de documentación y dependencias
+**Creado:** 2025-03-29T15:30:37+00:00
+**Cerrado:** 2025-03-29T15:38:14+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** documentation, enhancement
+
+- feat: agregado CHANGELOG.md siguiendo formato Keep a Changelog
+
+- docs: actualizado README.md con instrucciones de Docker y mejoras en documentación
+
+- chore: actualizadas dependencias (Spring Boot 3.4.4, Spring Cloud 2024.0.1)
+
+- fix: corregida advertencia de LoadBalancer con Caffeine Cache
+
+Closes #1
+
+---
+
+## #26: Actualización de Documentación y Dependencias
+**Creado:** 2025-03-29T15:26:30+00:00
+**Cerrado:** 2025-03-29T15:38:15+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** enhancement
+
+# Actualización de Documentación y Dependencias
+
+## Descripción
+Se han realizado actualizaciones significativas en la documentación y dependencias del proyecto:
+
+### Cambios en Documentación
+- Creación del archivo CHANGELOG.md siguiendo el formato Keep a Changelog
+- Actualización del README.md con:
+  - Instrucciones de Docker
+  - Mejoras en la descripción de características
+  - Actualización de enlaces de documentación
+  - Mejora en la descripción de requisitos
+
+### Actualizaciones de Dependencias
+- Spring Boot actualizado a 3.4.4
+- Spring Cloud actualizado a 2024.0.1
+
+## Impacto
+- Mejora en la documentación del proyecto
+- Actualización de dependencias para mantener el proyecto al día
+- Mejor seguimiento de cambios con el nuevo CHANGELOG
+
+## Tareas Relacionadas
+- [ ] Verificar compatibilidad de las nuevas versiones de Spring Boot y Spring Cloud
+- [ ] Actualizar la documentación técnica con las nuevas características
+- [ ] Revisar y actualizar los tests si es necesario
+
+## Etiquetas
+- documentation
+- dependencies
+- enhancement
+
+## Prioridad
+- Media
+
+## Estimación
+- 2 horas
+
+---
+
 ## #25: docs: update documentation and dependencies
 **Creado:** 2025-02-21T23:05:44+00:00
 **Cerrado:** 2025-02-21T23:06:10+00:00
