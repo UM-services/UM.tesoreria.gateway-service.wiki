@@ -1,13 +1,15 @@
-# UM Tesorería Gateway Service
+# 📋 Wiki del Proyecto Gateway Service
 
-Bienvenido a la Wiki del Gateway Service de UM Tesorería.
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
-## Propósito
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
-El Gateway Service es el componente central de enrutamiento y control de acceso para la arquitectura de microservicios de UM Tesorería.
+## ➡️ [Acceder a la Documentación Principal](https://um-services.github.io/UM.tesoreria.gateway-service/)
 
-## Navegación Rápida
+---
 
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/UM-services/UM.tesoreria.gateway-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/UM-services/UM.tesoreria.gateway-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/UM-services/UM.tesoreria.gateway-service/milestones)**: Ver el progreso de los hitos del proyecto.
